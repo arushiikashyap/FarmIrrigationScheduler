@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/farm_irrigation?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD

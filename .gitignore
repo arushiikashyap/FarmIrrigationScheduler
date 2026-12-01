@@ -1,0 +1,5 @@
+db.properties
+out/
+bin/
+.DS_Store
+*.class
